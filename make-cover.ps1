@@ -44,7 +44,7 @@ $g.DrawString("依据 GB 55001-2021 / JGJ 130-2011 / JT/T 1516-2024 / JGJ 162-20
 $linePen = New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(60,148,163,184), 1)
 $g.DrawLine($linePen, 74, 384, 620, 384)
 
-$g.DrawString("Windows 桌面程序  ·  .NET 8  ·  WPF  ·  离线授权", $fSmall, $bGray, 74, 452)
+$g.DrawString("Windows 桌面程序  ·  .NET 8  ·  WPF  ·  离线运行", $fSmall, $bGray, 74, 452)
 $g.DrawString("导出 Word 计算书  ·  图形可另存 PNG 附于计算书后", $fSmall, $bDim, 74, 484)
 $g.DrawString("github.com/gyl3dwork/gyl3dwork.github.io", $fSmall, $bDim, 74, 560)
 

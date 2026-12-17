@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/平台-Windows%2010%20%2F%2011-0078D4?style=flat-square&logo=windows" alt="平台">
   <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square&logo=dotnet" alt=".NET">
   <img src="https://img.shields.io/badge/界面-WPF%20%2B%20Prism-6C2BD9?style=flat-square" alt="WPF">
-  <img src="https://img.shields.io/badge/授权-离线机器码-16A34A?style=flat-square" alt="授权">
   <img src="https://img.shields.io/badge/计算核心-有限元矩阵位移法-0F766E?style=flat-square" alt="有限元">
 </p>
 
@@ -87,18 +86,9 @@ ManualCTK 把这三件事收进同一个窗口：**填参数 → 出验算表（
 
 ---
 
-## 获取与授权
-
-- 本项目为作者自用与内部交付工具，**源码不公开**。
-- **受弯构件模块免费**；满堂模板支架、双排落地作业架、型钢悬挑架三个模块需要授权。
-- 授权是**离线**的：授权文件绑定机器码，程序本地做 RSA 签名校验，不联网、不上报任何数据。
-- 试用、授权、定制需求，请在 [Issues](https://github.com/gyl3dwork/gyl3dwork/issues) 留言。
-
----
-
 ## 技术栈
 
-`.NET 8` · `WPF` · `Prism`（模块化 + MVVM）· `MaterialDesignInXAML` · `OxyPlot`（内力与布置图）· `OpenXML`（Word 计算书）· 离线授权（RSA-3072 公钥验签）
+`.NET 8` · `WPF` · `Prism`（模块化 + MVVM）· `MaterialDesignInXAML` · `OxyPlot`（内力与布置图）· `OpenXML`（Word 计算书）
 
 ---
 
